@@ -1,2 +1,0 @@
-67e6a69e3e1b4a53ff3c398bbee91c613bca624041ac838e1d984961a932db2c  release/windows-x64/app.exe
-055d42c251edbdd20696190fafa7d35e0a78f2e34da71196760788915673e72f  release/windows-x64/setup.exe
